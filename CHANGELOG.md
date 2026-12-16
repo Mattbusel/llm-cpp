@@ -2,6 +2,10 @@
 
 All notable changes to llm-cpp. Versions follow [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- Docs: new project site at https://mattbusel.github.io/llm-cpp/ ("Add ChatGPT or Claude to C++ with one file."), with install box, linked proof numbers and structured data; new social preview card.
+
 ## [1.4.0] - 2026-11-18
 
 `llm_stream.hpp` now has a standalone Server-Sent Events parser, so a project
